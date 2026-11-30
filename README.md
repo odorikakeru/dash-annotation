@@ -32,6 +32,8 @@ python demo/app.py
 
 Open the local URL printed by Dash. The demo sets `REACT_VERSION=19.2.4` before importing Dash. Its controls are outside the annotated region, while a live button, DMC cards/controls, an accordion, and a Plotly chart are underneath the overlay. The button, DMC controls, graph, and expandable panel let you check input pass-through and `ResizeObserver` behavior.
 
+For the AppShell and floating toolbox variation, run `python demo/app2.py`. This variation requires a prerelease build of Dash Mantine Components that includes `FloatingWindow`; the released DMC 3.0.0 does not include it. Its annotation menu switches modes and opens the toolbox in Edit mode. The toolbox closes when switching out of Edit mode; closing it switches to View mode. Select Edit to reopen it. The menu also provides **Clear All**. The toolbox's collapsed Style options section expands for color, stroke width, and font size; the window grows and shrinks with it. These controls are enabled when relevant to the active tool or selection; stroke width affects new annotations only, while color and font size also update a compatible selection. Undo and redo use local history.
+
 ## Interaction modes
 
 - **Edit** — Annotations are visible and interactive. The overlay captures pointer input, so the live workspace is visible but cannot be operated. Choose a drawing tool to create an annotation or Select to drag/delete one.
